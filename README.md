@@ -12,7 +12,7 @@ Shadowrocket URL:
 https://raw.githubusercontent.com/aidendrake9999/my_proxy_rules/main/mobile/shadowrocket-routing.conf
 ```
 
-Use Shadowrocket's Config/Rule mode after importing. `edgemirrors.com` is pinned to `VPS-GATEWAY`; local/China/UU Remote rules are direct.
+Use Shadowrocket's Config/Rule mode after importing. `edgemirrors.com` and unmatched traffic are pinned to Shadowrocket's existing `PROXY` policy; local/China/UU Remote rules are direct. Keep the REALITY node in Shadowrocket locally; do not publish node secrets here.
 
 ## Mac
 
