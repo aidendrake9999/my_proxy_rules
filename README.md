@@ -24,6 +24,17 @@ https://raw.githubusercontent.com/aidendrake9999/my_proxy_rules/main/mac/local-d
 
 See `mac/clashbar-snippet.yaml` for the local config block. The rule-provider uses `behavior: classical`.
 
+For ClashBar TUN mode on macOS, make sure the system DNS resolver IPs are routed into TUN so
+`dns-hijack` can return fake-ip answers for native CLI tools:
+
+```yaml
+tun:
+  route-address:
+    - 198.19.0.0/16
+    - 1.1.1.1/32
+    - 8.8.8.8/32
+```
+
 ## Layout
 
 - `mobile/`: iPhone Shadowrocket rules.

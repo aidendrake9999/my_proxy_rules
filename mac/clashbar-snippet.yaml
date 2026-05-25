@@ -10,6 +10,12 @@ rule-providers:
     proxy: DIRECT-REALITY
 
 rules:
+  - DOMAIN-SUFFIX,chatgpt.com,🐟 默认兜底-通用代理
+  - DOMAIN-SUFFIX,openai.com,🐟 默认兜底-通用代理
+  - DOMAIN-SUFFIX,oaistatic.com,🐟 默认兜底-通用代理
+  - DOMAIN-SUFFIX,oaiusercontent.com,🐟 默认兜底-通用代理
+  - DOMAIN-SUFFIX,claude.ai,🐟 默认兜底-通用代理
+  - DOMAIN-SUFFIX,anthropic.com,🐟 默认兜底-通用代理
   - DOMAIN-SUFFIX,edgemirrors.com,DIRECT-REALITY
   - DOMAIN,api.github.com,DIRECT-REALITY
   - DOMAIN-SUFFIX,github.com,DIRECT-REALITY
