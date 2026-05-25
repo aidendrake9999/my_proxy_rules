@@ -1,0 +1,21 @@
+# Add/replace this block in ClashBar/Mihomo config.
+rule-providers:
+  my-proxy-rules-local-direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/aidendrake9999/my_proxy_rules/main/mac/local-direct-classical.yaml
+    path: ./ruleset/my_proxy_rules_local_direct.yaml
+    interval: 3600
+    proxy: DIRECT-REALITY
+
+rules:
+  - DOMAIN-SUFFIX,edgemirrors.com,DIRECT-REALITY
+  - DOMAIN,api.github.com,DIRECT-REALITY
+  - DOMAIN-SUFFIX,github.com,DIRECT-REALITY
+  - DOMAIN-SUFFIX,githubusercontent.com,DIRECT-REALITY
+  - RULE-SET,my-proxy-rules-local-direct,🏠 本地直连
+  - IP-CIDR,38.64.60.66/32,REJECT,no-resolve
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT,no-resolve
+  - MATCH,🐟 默认兜底-通用代理
