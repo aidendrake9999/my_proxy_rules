@@ -152,6 +152,7 @@ payload:
   - DOMAIN-SUFFIX,mmstat.com
   - DOMAIN-SUFFIX,tickstep.com
   - DOMAIN-SUFFIX,sdu.edu.cn
+  - DOMAIN-SUFFIX,zhiniw.com
   - IP-CIDR,202.194.17.1/32,no-resolve
   - IP-CIDR,124.238.251.141/32,no-resolve
   - IP-CIDR,111.62.149.119/32,no-resolve
