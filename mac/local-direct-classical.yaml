@@ -10,6 +10,11 @@ payload:
   - PROCESS-NAME,UURemoteDaemon
   - PROCESS-NAME,UURemoteServer
   - PROCESS-NAME,UURemoteHelper
+  - PROCESS-NAME,ToDesk
+  - PROCESS-NAME,ToDesk_Service
+  - PROCESS-NAME,ToDesk_Session_Proxy
+  - PROCESS-NAME,ToDesk_XPCHelper
+  - DOMAIN-SUFFIX,todesk.com
   - DOMAIN,dash.cloudflare.com
   - DOMAIN,login.cloudflare.com
   - DOMAIN,challenges.cloudflare.com
