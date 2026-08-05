@@ -58,6 +58,11 @@ payload:
   - DOMAIN,airouter.service.itstudio.club
   - DOMAIN,heyunidc.cn
   - DOMAIN,www.heyunidc.cn
+  # Explicit local-direct coverage for PlayGM, QSpace, and Aliyun Drive.
+  # Keep these ahead of the generic suffix list so their intent is discoverable.
+  - DOMAIN-SUFFIX,playgm.cc
+  - DOMAIN-SUFFIX,qspace.awehunt.com
+  - DOMAIN-SUFFIX,qspace-api.awehunt.com
   - DOMAIN,alipan.com
   - DOMAIN,www.alipan.com
   - DOMAIN,api.alipan.com
@@ -145,6 +150,9 @@ payload:
   - DOMAIN-SUFFIX,alipan.com
   - DOMAIN-SUFFIX,aliyundrive.com
   - DOMAIN-SUFFIX,aliyundrive.net
+  - DOMAIN-SUFFIX,aliyundrive.cloud
+  - DOMAIN-SUFFIX,aliyunpds.com
+  - DOMAIN-SUFFIX,alicloudccp.com
   - DOMAIN-SUFFIX,aliyun.com
   - DOMAIN-SUFFIX,aliyuncs.com
   - DOMAIN-SUFFIX,alibabacloud.com
